@@ -1,0 +1,122 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "I. What makes programs appear intelligent?",
+    "part": "Volume I · 1981"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "II. Finding solutions by structured search",
+    "part": "Volume I · 1981"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "III. Deciding what knowledge a program can use",
+    "part": "Volume I · 1981"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "IV. From sentences to usable interpretations",
+    "part": "Volume I · 1981"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "V. Recovering words and meaning from sound",
+    "part": "Volume I · 1981"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "VI. Languages for building symbolic programs",
+    "part": "Volume II · 1982"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "VII. AI as a tool for scientific reasoning",
+    "part": "Volume II · 1982"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "VIII. Medical expert systems as historical case studies",
+    "part": "Volume II · 1982"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "IX. Tutoring as diagnosis and feedback",
+    "part": "Volume II · 1982"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "X. From intentions to programs",
+    "part": "Volume II · 1982"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "XI. Cognitive models as executable hypotheses",
+    "part": "Volume III · 1982"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "XII. Automated deduction and its control",
+    "part": "Volume III · 1982"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "XIII. Interpreting visual measurements",
+    "part": "Volume III · 1982"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "XIV. How experience changes a program",
+    "part": "Volume III · 1982"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "XV. Building and coordinating plans",
+    "part": "Volume III · 1982"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "XVI. A shared workspace for competing hypotheses",
+    "part": "Volume IV · 1989"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "XVII. Coordinating partial problem solvers",
+    "part": "Volume IV · 1989"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "XVIII. Designing and validating specialist advice systems",
+    "part": "Volume IV · 1989"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "XIX. From linguistic form to situated meaning",
+    "part": "Volume IV · 1989"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "XX. Turning requirements into derivations",
+    "part": "Volume IV · 1989"
+  },
+  {
+    "file": "chapters/21.md",
+    "title": "XXI. Reasoning about physical change with partial parameters",
+    "part": "Volume IV · 1989"
+  },
+  {
+    "file": "chapters/22.md",
+    "title": "XXII. Combining simulations with explicit domain knowledge",
+    "part": "Volume IV · 1989"
+  },
+  {
+    "file": "chapters/23.md",
+    "title": "XXIII. Vision from pixel evidence to structured objects",
+    "part": "Volume IV · 1989"
+  }
+]
